@@ -1,0 +1,3 @@
+import type { ReactNode } from "react";
+type PageIntroProps = { eyebrow: string; title: string; description: string; children?: ReactNode };
+export function PageIntro({ eyebrow, title, description, children }: PageIntroProps) { return <main className="page-shell flex flex-1 py-12 sm:py-20"><section className="w-full max-w-2xl"><p className="eyebrow">{eyebrow}</p><h1 className="mt-3 text-3xl font-semibold tracking-tight text-ink sm:text-5xl">{title}</h1><p className="mt-5 text-base leading-7 text-muted sm:text-lg">{description}</p>{children && <div className="mt-8">{children}</div>}</section></main>; }
